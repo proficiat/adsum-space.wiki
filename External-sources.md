@@ -1,0 +1,7 @@
+# Initial ingredients: 
+
+[How to Build a React App that Works with a Rails 5.1 API](https://www.sitepoint.com/react-rails-5-1/)
+
+[A Top Shelf Web Stack—Rails 5 API + ActiveAdmin + Create React App](https://medium.com/superhighfives/a-top-shelf-web-stack-rails-5-api-activeadmin-create-react-app-de5481b7ec0b)
+
+[Your last ESLint config](https://medium.com/@netczuk/your-last-eslint-config-9e35bace2f99)
