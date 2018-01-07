@@ -7,3 +7,6 @@
 [Your last ESLint config](https://medium.com/@netczuk/your-last-eslint-config-9e35bace2f99)
 
 [React Router](https://reacttraining.com/react-router/web/guides/philosophy)
+
+# Tips:
+[How to write highly readable React code — 10 coding style tips](https://medium.freecodecamp.org/10-points-to-remember-thatll-help-you-master-coding-in-reactjs-library-d0520d8c73d8)
