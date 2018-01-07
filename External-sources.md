@@ -13,6 +13,8 @@
 [CSS Grid Layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout)
 
 # React Tips:
+[React patterns](https://reactpatterns.com/)
+
 [What’s New in React 16 and Fiber Explanation](https://edgecoders.com/react-16-features-and-fiber-explanation-e779544bb1b7)
 
 [How to write highly readable React code — 10 coding style tips](https://medium.freecodecamp.org/10-points-to-remember-thatll-help-you-master-coding-in-reactjs-library-d0520d8c73d8)
