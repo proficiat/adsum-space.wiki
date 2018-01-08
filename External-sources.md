@@ -9,6 +9,8 @@
 # Libs:
 [React Router](https://reacttraining.com/react-router/web/guides/philosophy)
 
+[Styled-Components](https://www.styled-components.com/)
+
 # CSS Tips:
 [CSS Grid Layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout)
 
