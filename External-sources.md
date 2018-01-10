@@ -7,6 +7,8 @@
 [Your last ESLint config](https://medium.com/@netczuk/your-last-eslint-config-9e35bace2f99)
 
 # Libs:
+[Redux-Saga](https://redux-saga.js.org/)
+
 [React Router](https://reacttraining.com/react-router/web/guides/philosophy)
 
 [Styled-Components](https://www.styled-components.com/)
